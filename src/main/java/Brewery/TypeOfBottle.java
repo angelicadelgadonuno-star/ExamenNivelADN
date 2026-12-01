@@ -11,7 +11,7 @@ public enum TypeOfBottle {
     }
 
     public String displayName() {
-        return name().toLowerCase().replace("-", " ");
+        return name().toLowerCase().replace("_", " ");
         }
     }
 
