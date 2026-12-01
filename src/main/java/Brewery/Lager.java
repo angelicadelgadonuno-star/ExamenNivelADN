@@ -30,7 +30,7 @@ public class Lager extends Beer implements Bottleable {
 
     @Override
     public String getBeerRelevantInfo() {
-        return "The " + getBeerName() + " (ABV " + getAlcoholVolume() + "%, brewed on " + getManufactureDate()+ ") is a Lager brewed with "
+        return "The " + getBeerName() + " (ABV " + getAlcoholVolume() + "%, brewed on " + getManufactureDate() + ") is a Lager brewed with "
                 + beerBrewingProcess() + " and " + bottlingProcess();
     }
 }

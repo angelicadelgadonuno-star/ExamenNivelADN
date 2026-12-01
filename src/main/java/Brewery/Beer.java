@@ -2,7 +2,7 @@ package Brewery;
 
 import java.time.LocalDate;
 
-public abstract  class Beer {
+public abstract class Beer {
 
     private final String beerName;
     private final double alcoholVolume;

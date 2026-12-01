@@ -28,7 +28,6 @@ public class IPA extends Beer implements Bottleable {
                 + beerBrewingProcess() + " and " + bottlingProcess();
     }
 
-
     @Override
     public String bottlingProcess() {
         return "bottled in a " + getTypeOfBottle().displayName()

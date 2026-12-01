@@ -2,17 +2,13 @@ package Brewery;
 
 import java.time.LocalDate;
 
-public class Stout extends Beer{
+public class Stout extends Beer {
 
     private final String maltType;
 
     public Stout(String beerName, double alcoholVolume, LocalDate manufactureDate, TypeOfBottle typeOfBottle, String maltType) {
         super(beerName, alcoholVolume, manufactureDate, typeOfBottle);
         this.maltType = maltType;
-    }
-
-    public String getMaltType() {
-        return maltType;
     }
 
     @Override
@@ -27,7 +23,7 @@ public class Stout extends Beer{
 
     @Override
     public String getBeerRelevantInfo() {
-        return "The " + getBeerName() + " (ABV " + getAlcoholVolume()+ "%, brewed on " + getManufactureDate() + ") is a Stout brewed with "
+        return "The " + getBeerName() + " (ABV " + getAlcoholVolume() + "%, brewed on " + getManufactureDate() + ") is a Stout brewed with "
                 + beerBrewingProcess() + " and sold only in a "
                 + getTypeOfBottle().displayName() + " (not bottled).";
     }
