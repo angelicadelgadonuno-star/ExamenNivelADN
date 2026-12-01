@@ -10,11 +10,17 @@ public abstract  class Beer {
     private final TypeOfBottle typeOfBottle;
 
     public Beer(String beerName, double alcoholVolume, LocalDate manufactureDate, TypeOfBottle typeOfBottle) {
+        if (!isContainerAllowed(typeOfBottle)) {
+            throw new IllegalArgumentException(
+                    typeOfBottle + " not allowed for " + getClass().getSimpleName());
+        }
         this.beerName = beerName;
         this.alcoholVolume = alcoholVolume;
         this.manufactureDate = manufactureDate;
         this.typeOfBottle = typeOfBottle;
     }
+
+    public abstract boolean isContainerAllowed(TypeOfBottle type);
 
     public String getBeerName() {
         return beerName;
@@ -31,6 +37,10 @@ public abstract  class Beer {
     public TypeOfBottle getTypeOfBottle() {
         return typeOfBottle;
     }
+
+    public abstract String beerBrewingProcess();
+
+    public abstract String getBeerRelevantInfo();
 
     @Override
     public String toString() {
